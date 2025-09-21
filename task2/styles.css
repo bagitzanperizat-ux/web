@@ -1,0 +1,90 @@
+/* General page style */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(to bottom, #f0f4f8, #d9e2ec);
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background-color: #dd32c4;
+  color: white;
+  padding: 30px 0;
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+}
+
+/* Content container */
+.content {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+h1, h2, h3 {
+  margin-top: 20px;
+}
+
+h2 {
+  color: #7b034d;
+}
+
+h3 {
+  font-style: italic;
+  color: #555;
+}
+
+/* Paragraphs */
+p {
+  font-size: 16px;
+}
+
+/* Lists */
+ol, ul {
+  margin-left: 20px;
+  padding-left: 10px;
+}
+
+ul {
+  list-style-type: square;
+}
+
+/* Image */
+img {
+  max-width: 30%;
+  display: block;
+  margin: 20px auto;
+  border-radius: 8px;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+} 
+
+/* Links / Button */
+a {
+  color: #2E86C1;
+  text-decoration: none;
+  margin-right: 15px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #d738aa;
+  color: white;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #ce24a3;
+}

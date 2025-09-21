@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* Header */
+.header {
+  background-color: #c820ac;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* Navigation bar */
+.nav {
+  background-color: #721b68;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  display: inline-block;
+}
+
+.nav a:hover {
+  background-color: #ea80cb;
+  border-radius: 4px;
+}
+
+/* Sidebar */
+.sidebar {
+  float: left;
+  width: 28%;
+  background-color: #fbbcf0;
+  padding: 20px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+  min-height: 400px;
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 10px 0;
+  padding: 8px;
+  background-color: #ffb9f6;
+  border-radius: 4px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: black;
+  display: block;
+}
+
+/* Main content */
+.content {
+  float: right;
+  width: 66%;
+  background-color: #fff;
+  padding: 20px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+  min-height: 400px;
+}
+
+.content h2 {
+  color: #c12e8b;
+  margin-top: 20px;
+}
+
+/* Footer */
+.footer {
+  clear: both;
+  background-color: #ed43ac;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
